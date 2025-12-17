@@ -1,7 +1,7 @@
 to crearte a new python env
 conda create -n ros_sst_llm python=3.10
 
-Introduction:
+## Introduction:
 
 The topic i chose for the internship is "LLM-Based Error Recovery and Re-Planning for Manipulation".
 
@@ -19,7 +19,7 @@ Speech to text is done using vosk small model which is in sttt.py
 
 prompt which i gave to the llm :Inspection task: Pick up an object at position x=0.4, y=0.1, z=0.15
 
-Setup:
+## Setup:
 
 1. Camera has been added to the fr3_sim_ws
 2. The camera description is located in fr3_sim_description/robots/fr3
@@ -28,15 +28,19 @@ Setup:
 LLM:
 The LLM used for this project is qwen2.5.gguf. which has 7million parameters and is a smaller model which works with cpu and 16gb ram as minimum requirement.
 
-Examples folder:
+Download the model from "https://ollama.com/library/qwen2.5-coder:7b-instruct-q4_K_M"
+
+## Examples folder:
+
 The folder contains example script that the LLM can use as context through prompting. The folder is accessed by the LLM through the promp_config.json file.
 
-Testing:
+## Testing:
+
 The testing of the script was done manually byt copying the code and pasting it in the fr3_control_ws workspace.
 
 The code can be replaced inside the folder: fr3_control_ws\src\fr3_motion_planning\fr3_motion_planning\fr3_planner.py
 
-Execution:
+## Execution:
 
 In order to execute the script from llm
 
