@@ -28,7 +28,8 @@ prompt which i gave to the llm :Inspection task: Pick up an object at position x
 LLM:
 The LLM used for this project is qwen2.5.gguf. which has 7million parameters and is a smaller model which works with cpu and 16gb ram as minimum requirement.
 
-Download the model from "https://ollama.com/library/qwen2.5-coder:7b-instruct-q4_K_M"
+Download the model from "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF/tree/main"
+Specific model downloaded : qwen2.5-coder-7b-instruct-q4_k_m.gguf
 
 ## Examples folder:
 
